@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\GitStudy\\Codekata_2016\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{07080313-2B20-4F88-BC71-2CE95183B25F}|Codekata_2016\\Codekata_2016.vcxproj|C:\\GitStudy\\Codekata_2016\\Codekata_2016\\solution.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{07080313-2B20-4F88-BC71-2CE95183B25F}|Codekata_2016\\Codekata_2016.vcxproj|solutionrelative:Codekata_2016\\solution.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "solution.cpp",
+              "DocumentMoniker": "C:\\GitStudy\\Codekata_2016\\Codekata_2016\\solution.cpp",
+              "RelativeDocumentMoniker": "Codekata_2016\\solution.cpp",
+              "ToolTip": "C:\\GitStudy\\Codekata_2016\\Codekata_2016\\solution.cpp",
+              "RelativeToolTip": "Codekata_2016\\solution.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwBoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-11T03:41:36.302Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
